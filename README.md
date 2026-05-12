@@ -1,5 +1,25 @@
-This paper provides a definitive methodology to resolve the Hubble Crisis without the introduction of 'Dark Energy' or the hypothesis of 'accelerated cosmic expansion.' While standard cosmology interprets redshift as a result of the geometric expansion of spacetime, this study redefines it as an energy attenuation phenomenon occurring as photons traverse the Active Resistance Medium (ARM)—an intrinsic property of space itself.
+# The Kappa-Model: Resolving the Hubble Crisis
 
-Adhering to the principle of Occam’s Razor, this model demonstrates that the observed redshift-distance relationship can be precisely explained without any hypothetical constructs such as Dark Energy. By treating space not as a passive vacuum but as an active medium characterized by the Space Resistance Coefficient (kappa), we provide a physically consistent foundation for the Hubble Tension, a long-standing paradox of the Lambda-CDM model.
+This repository serves as the official archive for the **Space Resistance Coefficient ($\kappa$) Model**, providing a theoretical solution to the Hubble Tension and Dark Matter discrepancies.
 
-Furthermore, we reveal that the kappa coefficient derived in this model shares a common physical origin with the key variables required to solve the mass discrepancy problem in galactic dynamics (Dark Matter). This suggests a preliminary architecture for unifying macro-cosmology and galactic mechanics, proposing a new fundamental framework for the next generation of physical cosmology.
+## 📄 Official Paper
+
+*   **[Read the Full Technical Paper (PDF)](Paper_Cosmic_Redshift_Kappa_Model_Raymond_Stone.pdf)**
+    * *Title: Reinterpreting Cosmic Redshift without Dark Energy: Resolving the Hubble Crisis via the Space Resistance Coefficient ($\kappa$) Model*
+    * *Author: Raymond Stone*
+
+## 🔭 Abstract
+
+This study redefines cosmic redshift as an energy attenuation phenomenon occurring as photons traverse the **Active Resistance Medium (ARM)**—an intrinsic property of space itself. By treating space not as a passive vacuum but as an active medium characterized by the **$\kappa$ coefficient**, we provide a physically consistent foundation for the Hubble Tension. 
+
+This model demonstrates that the observed redshift-distance relationship can be explained without the introduction of 'Dark Energy' or 'Dark Matter' particles, adhering to the principle of Occam’s Razor.
+
+## 📬 Contact
+
+**Raymond Stone**  
+Independent Researcher  
+Email: [r.stone.tech80@proton.me](mailto:r.stone.tech80@proton.me)
+
+---
+
+*© 2026 Raymond Stone. All rights reserved. Unauthorized reproduction of the internal data without citation is prohibited.*
